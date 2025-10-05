@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Tithyareak App By Mee",
+    "description": "Welcome to my Tithyareak App - with many tools that you don't wanna know!"
+  },
+  "Homepage": {
+    "title": "Tithyareak App",
+    "description": "Tithyareak App have many tools that you don't wanna use!!",
+    "linkText": "Just click here",
+    "developerAlt": "developer"
+  },
+  "About": {
+    "title": "About us",
+    "description": "This is the about page of the website"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "Sorry, we couldn't find that page.",
+    "back": "Click here to go back to the homepage"
+  }
+}
